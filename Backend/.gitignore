@@ -1,0 +1,6 @@
+.env
+firebase-service.json
+# Ignore node_modules
+node_modules/
+Backend/node_modules/
+Fronted/node_modules/
